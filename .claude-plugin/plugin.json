@@ -1,0 +1,10 @@
+{
+  "name": "agent-legal-team",
+  "version": "0.1.0",
+  "description": "Track Vietnamese legal sources and prepare case files for human review.",
+  "license": "MIT",
+  "author": {
+    "name": "Nguyễn Quang Đức"
+  },
+  "skills": "./skills/"
+}

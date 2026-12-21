@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "repo_key": "agent-legal-team",
+  "station_env": "WS_AGENT_LEGAL_TEAM",
+  "area_id": "legal_workspace",
+  "station_kind": "department",
+  "clients": true,
+  "legacy_envs": [],
+  "slots": {
+    "legal_standards": {"path": "01_LEGAL_STANDARDS"},
+    "source_registry": {"path": "01_LEGAL_STANDARDS/Legal_Source_Registry"},
+    "source_snapshots": {"path": "01_LEGAL_STANDARDS/Legal_Source_Snapshots"},
+    "playbooks": {"path": "01_LEGAL_STANDARDS/Review_Playbooks"},
+    "legal_documents": {"path": "02_LEGAL_DOCUMENTS"},
+    "legal_reviews": {"path": "03_LEGAL_REVIEWS"},
+    "legal_opinions": {"path": "03_LEGAL_REVIEWS/Legal_Opinions"},
+    "regulatory_watch": {"path": "03_LEGAL_REVIEWS/Regulatory_Watch"},
+    "meetings": {"path": "99_MEETING_NOTES/Legal_Briefings"},
+    "state": {"path": ".station"}
+  },
+  "standalone_scaffold": [
+    "01_LEGAL_STANDARDS/Legal_Source_Registry",
+    "01_LEGAL_STANDARDS/Legal_Source_Snapshots",
+    "02_LEGAL_DOCUMENTS",
+    "03_LEGAL_REVIEWS",
+    "99_MEETING_NOTES"
+  ]
+}

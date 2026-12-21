@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+  <title id="title">Agent Legal Team</title>
+  <desc id="desc">A legal source record connected to an effective-date timeline and a review sheet.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#24404a" stroke-opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="320" fill="#09161c"/>
+  <rect x="576" width="384" height="320" fill="url(#grid)"/>
+  <path d="M56 74h32" stroke="#5ce1c3" stroke-width="4"/>
+  <text x="56" y="154" fill="#f2faf8" font-family="system-ui, sans-serif" font-size="53" font-weight="700">Agent Legal Team</text>
+  <text x="58" y="197" fill="#b7d2d3" font-family="system-ui, sans-serif" font-size="22">Vietnamese legal source registry</text>
+  <g fill="#102730" stroke="#387080" stroke-width="2">
+    <rect x="638" y="45" width="210" height="82" rx="10"/>
+    <rect x="608" y="146" width="204" height="72" rx="10"/>
+    <rect x="791" y="175" width="107" height="104" rx="10"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-width="3">
+    <path d="M662 70h64m-64 14h160m-160 15h107M814 227h50m-50 13h40m-40 13h49" stroke="#7da1a8"/>
+    <path d="M629 180h143m-143 17h48m68-70v19m-20 72v32h66" stroke="#5ce1c3"/>
+    <path d="m815 204 6 6 13-14" stroke="#5ce1c3"/>
+  </g>
+  <g fill="#09161c" stroke="#5ce1c3" stroke-width="2">
+    <circle cx="646" cy="180" r="5"/><circle cx="707" cy="180" r="5"/><circle cx="761" cy="180" r="5"/>
+  </g>
+</svg>

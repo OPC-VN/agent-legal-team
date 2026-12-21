@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Legal source or relation JSONL record",
+  "oneOf": [{"$ref": "#/$defs/source"}, {"$ref": "#/$defs/relation"}],
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "title", "document_number", "source_class", "authority", "verification_level", "verified_at", "official_url"],
+      "properties": {
+        "source_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "title": {"type": "string", "minLength": 1},
+        "document_number": {"type": "string", "minLength": 1},
+        "doc_type": {"type": ["string", "null"]},
+        "issuing_body": {"type": ["string", "null"]},
+        "source_class": {"enum": ["binding_law", "practice", "sample", "company_policy"]},
+        "authority": {"enum": ["official", "secondary"]},
+        "verification_level": {"enum": ["metadata_only", "article_reviewed"]},
+        "verified_at": {"type": ["string", "null"], "format": "date"},
+        "official_url": {"type": "string", "format": "uri", "pattern": "^https?://"},
+        "article_locator": {"type": ["string", "null"], "minLength": 1},
+        "published_at": {"type": ["string", "null"], "format": "date"},
+        "effective_from": {"type": ["string", "null"], "format": "date"},
+        "effective_to": {"type": ["string", "null"], "format": "date"},
+        "status": {"enum": ["in_force", "partially_expired", "expired", "draft"]},
+        "domain": {"type": ["string", "null"]},
+        "applicability": {"type": ["string", "null"]},
+        "review_due_at": {"type": ["string", "null"], "format": "date"},
+        "reviewed_by": {"type": ["string", "null"], "minLength": 1},
+        "evidence_ref": {"type": ["string", "null"]}
+      },
+      "if": {"properties": {"verification_level": {"const": "article_reviewed"}}},
+      "then": {
+        "required": ["article_locator", "reviewed_by"],
+        "properties": {
+          "verified_at": {"type": "string"},
+          "article_locator": {"type": "string"},
+          "reviewed_by": {"type": "string"}
+        }
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_id", "target_id", "relation_type", "effective_from"],
+      "properties": {
+        "source_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "target_id": {"type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+        "relation_type": {"enum": ["amends", "amended_by", "supersedes", "guided_by"]},
+        "effective_from": {"type": "string", "format": "date"}
+      }
+    }
+  }
+}

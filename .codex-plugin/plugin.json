@@ -1,0 +1,20 @@
+{
+  "name": "agent-legal-team",
+  "version": "0.1.0",
+  "description": "Drafting and review support for Vietnamese legal workflows.",
+  "author": {
+    "name": "Nguyễn Quang Đức"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Legal Team",
+    "shortDescription": "Drafting and review support for Vietnamese legal workflows.",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ]
+  }
+}

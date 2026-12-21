@@ -1,0 +1,15 @@
+{
+  "name": "Agent Legal Team",
+  "tagline": "Track Vietnamese legal sources and prepare case files for human review.",
+  "repo": "https://github.com/OPC-VN/agent-legal-team",
+  "site": "https://opc-vn.github.io/agent-legal-team/",
+  "license": "MIT",
+  "languages": [
+    "en",
+    "vi"
+  ],
+  "demo_kinds": [
+    "doc"
+  ],
+  "publishable": true
+}

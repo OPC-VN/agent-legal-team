@@ -1,0 +1,25 @@
+runtime/
+workspaces/
+.env
+.env.*
+!.env.example
+.tmp/
+.venv/
+build/
+*.egg-info/
+__pycache__/
+.coverage
+studio.local.json
+.claude/settings.local.json
+.claude/worktrees/
+docs/plans/
+docs/evidence/
+
+# Station data
+sources.jsonl
+relations.jsonl
+CASE.json
+_PROJECTS/
+!/tests/fixtures/sources.jsonl
+!/tests/fixtures/relations.jsonl
+!/tests/fixtures/CASE.json

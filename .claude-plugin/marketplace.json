@@ -1,0 +1,19 @@
+{
+  "name": "agent-legal-team",
+  "description": "Drafting and review support for Vietnamese legal workflows.",
+  "owner": {
+    "name": "Nguyễn Quang Đức and the OPC Vietnam community"
+  },
+  "plugins": [
+    {
+      "name": "agent-legal-team",
+      "description": "Drafting and review support for Vietnamese legal workflows: dated legal source register, internal and client draft modes, human sign-off before delivery.",
+      "version": "0.1.0",
+      "source": "./",
+      "license": "MIT",
+      "author": {
+        "name": "Nguyễn Quang Đức"
+      }
+    }
+  ]
+}

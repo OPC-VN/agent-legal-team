@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Legal case",
+  "type": "object",
+  "required": ["case_id", "mode", "status"],
+  "properties": {
+    "case_id": {"type": "string", "pattern": "^[a-z0-9]+(?:[-_][a-z0-9]+)*$"},
+    "mode": {"enum": ["internal", "client"]},
+    "client_id": {"type": ["string", "null"], "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"},
+    "status": {"enum": ["draft", "needs_legal_review", "approved", "rejected"]},
+    "as_of": {"type": "string", "format": "date"},
+    "assigned_to": {"type": "string", "pattern": "\\S"},
+    "signed_by": {"type": "string", "pattern": "\\S"},
+    "signed_at": {"type": "string", "format": "date"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"mode": {"const": "client"}}},
+      "then": {"required": ["client_id"], "properties": {"client_id": {"type": "string"}}},
+      "else": {"properties": {"client_id": {"type": "null"}}}
+    },
+    {
+      "if": {"properties": {"status": {"const": "approved"}}},
+      "then": {"required": ["signed_by", "signed_at"]}
+    }
+  ]
+}

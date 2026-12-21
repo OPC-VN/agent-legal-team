@@ -1,0 +1,10 @@
+[
+  {"name": "Cơ sở dữ liệu quốc gia về văn bản pháp luật", "url": "https://vbpl.moj.gov.vn/", "source_class": "binding_law", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Tra toàn văn, hiệu lực và quan hệ giữa văn bản"},
+  {"name": "Công báo điện tử", "url": "https://congbao.chinhphu.vn/", "source_class": "binding_law", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Đối chiếu bản công bố chính thức"},
+  {"name": "Hệ thống văn bản Chính phủ", "url": "https://vanban.chinhphu.vn/", "source_class": "binding_law", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Tra văn bản của Chính phủ và số hiệu công bố"},
+  {"name": "Cổng Thông tin điện tử Chính phủ", "url": "https://chinhphu.vn/", "source_class": "binding_law", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Tìm mục công bố văn bản của Chính phủ"},
+  {"name": "Bộ Pháp điển", "url": "https://phapdien.moj.gov.vn/", "source_class": "binding_law", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Tra theo chủ đề và đề mục"},
+  {"name": "Trang thông tin án lệ", "url": "https://anle.toaan.gov.vn/", "source_class": "practice", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Tìm án lệ đã công bố và kiểm phạm vi áp dụng"},
+  {"name": "Cổng công bố bản án, quyết định của Tòa án", "url": "https://congbobanan.toaan.gov.vn/", "source_class": "practice", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Tra cứu thực tiễn xét xử"},
+  {"name": "Cổng thông tin quốc gia về đăng ký doanh nghiệp", "url": "https://dangkykinhdoanh.gov.vn/", "source_class": "practice", "authority": "official", "verification_level": "metadata_only", "verified_at": null, "use": "Đối chiếu thủ tục và biểu mẫu"}
+]
