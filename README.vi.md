@@ -12,7 +12,7 @@ title: Agent Legal Team
 
 ![Phiếu nguồn, dòng thời gian hiệu lực và phiếu rà soát](docs/media/hero.svg)
 
-**Phiên bản 0.1.0 · Bản đầu đang chuẩn bị phát hành.** [English](README.md)
+**Phiên bản 0.1.0 · Bản phát hành công khai đầu tiên.** [English](README.md)
 
 ## Tính năng
 

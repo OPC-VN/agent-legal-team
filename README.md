@@ -12,7 +12,7 @@ title: Agent Legal Team
 
 ![A source record, an effective-date timeline, and a review sheet](docs/media/hero.svg)
 
-**Version 0.1.0 · Initial release candidate.** [Tiếng Việt](README.vi.md)
+**Version 0.1.0 · First public release.** [Tiếng Việt](README.vi.md)
 
 ## Features
 
